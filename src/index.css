@@ -1,0 +1,60 @@
+/* ===== GLOBAL WINDOW DESIGN ===== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(180deg, #f8fbff 0%, #ffffff 100%);
+  color: #0b1a3f;
+  overflow-x: hidden;
+}
+
+/* ===== Full Window Layout ===== */
+.app-window {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ===== Main Content (Between Navbar & Footer) ===== */
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* ===== Scrollbar Hidden & Smooth Scroll ===== */
+::-webkit-scrollbar {
+  width: 0px;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+/* ===== Fade-In Animation ===== */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== Responsive Section Wrapper ===== */
+section {
+  animation: fadeIn 1.2s ease-in-out;
+  scroll-margin-top: 100px;
+}
+
+/* Subtle Background Glass Look (Optional for hero area) */
+.hero-glass {
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 20px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.05);
+  padding: 2rem;
+}

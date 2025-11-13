@@ -1,0 +1,159 @@
+/* =============================
+   ABOUT PAGE STYLES
+============================= */
+.about-section {
+  padding: 6rem 8%;
+  background-color: #f8fbff;
+  color: #0b1a3f;
+}
+
+/* ----------- Intro Layout ----------- */
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+  flex-wrap: wrap;
+  margin-bottom: 5rem;
+}
+
+.about-image {
+  flex: 1 1 45%;
+  display: flex;
+  justify-content: center;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 480px;
+  border-radius: 15px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  transition: transform 0.4s ease;
+}
+
+.about-image img:hover {
+  transform: scale(1.03);
+}
+
+.about-text {
+  flex: 1 1 50%;
+}
+
+.about-heading {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #071a60;
+  margin-bottom: 1.5rem;
+}
+
+.about-heading span {
+  color: #ff7a00;
+}
+
+.about-description {
+  color: #4a4a4a;
+  font-size: 1rem;
+  line-height: 1.8;
+  margin-bottom: 1.2rem;
+}
+
+.about-button {
+  background: linear-gradient(90deg, #ff7a00, #ff3b3f);
+  color: #fff;
+  border: none;
+  padding: 0.9rem 2rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 5px 15px rgba(255, 100, 50, 0.3);
+}
+
+.about-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(255, 100, 50, 0.4);
+}
+
+/* ----------- Why Choose Us ----------- */
+.why-choose {
+  text-align: center;
+}
+
+.choose-heading {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #071a60;
+  margin-bottom: 2rem;
+}
+
+.choose-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.choose-card {
+  background-color: #ffffff;
+  padding: 2rem 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.choose-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.choose-icon {
+  font-size: 2rem;
+  color: #ff7a00;
+  margin-bottom: 1rem;
+}
+
+.choose-card h4 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #071a60;
+}
+
+.choose-card p {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* ----------- Responsive Design ----------- */
+@media (max-width: 992px) {
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-image img {
+    max-width: 400px;
+  }
+
+  .about-heading {
+    font-size: 2rem;
+  }
+
+  .choose-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 576px) {
+  .choose-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-heading {
+    font-size: 1.8rem;
+  }
+
+  .about-description {
+    font-size: 0.95rem;
+  }
+}
